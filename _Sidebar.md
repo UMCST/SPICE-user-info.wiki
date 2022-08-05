@@ -1,7 +1,5 @@
 # [Home](https://github.com/UMCST/SPICE-user-info/wiki/Home)
 
-----
-
 ### External Links
 
 [SPICE Airtable](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
