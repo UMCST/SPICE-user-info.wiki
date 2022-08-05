@@ -31,7 +31,7 @@
 ----
 
 **Option 1:** Direct internet connection, 
-[TinkerTry.com](TinkerTry.com) has updated commands
+[TinkerTry.com](https://TinkerTry.com) has updated commands
 `web proxy config –proxy=http://<proxy-url:port>`
 
 1. Ensure prerequisites are in place
