@@ -1,6 +1,3 @@
-Table of Contents:
-
-[[_TOC_]]
 ## Patching vCenter
 
 1. patch vCenter via the management console found at: `https://[hostname].:5480`
