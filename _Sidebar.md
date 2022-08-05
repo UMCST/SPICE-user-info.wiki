@@ -1,4 +1,4 @@
-# [Home](/Home)
+# [Home](https://github.com/UMCST/SPICE-user-info/wiki/Home)
 
 ----
 
