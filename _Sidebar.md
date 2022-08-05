@@ -2,6 +2,8 @@
 
 ----
 
+https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Guacamole-Admin-Guide
+
 ### External Links
 
 [SPICE Public Wiki](https://gitlab.com/Fatal016/spice-wiki-external/-/wikis/home)
@@ -14,18 +16,18 @@
 
 #### Patching
 
-[SPICE Bi Weekly Patching Guide](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-Bi-Weekly-Patching-Guide)
+[SPICE Bi Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Bi-Weekly-Patching-Guide)
 
-[SPICE On Campus Patching Guide](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-On-Campus-Patching-Guide)
+[SPICE On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-On-Campus-Patching-Guide)
 
-[SPICE vCenter & ESXi Patching Guide](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-vCenter-&-ESXi-Patching-Guide)
+[SPICE vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-vCenter-&-ESXi-Patching-Guide)
 
 #### Setup
 
-[SPICE WireGuard Setup](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-Wireguard-Setup)
+[SPICE WireGuard Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Wireguard-Setup)
 
-[SPICE WireGuard Application Setup](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-WireGuard-Application-Setup)
+[SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
 
 #### Unsorted
 
-[SPICE Guacamole Admin Guide](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-Guacamole-Admin-Guide)
+[SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Guacamole-Admin-Guide)
