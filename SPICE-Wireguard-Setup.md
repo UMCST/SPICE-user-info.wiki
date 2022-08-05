@@ -38,5 +38,5 @@ which will output a file of the same name with ".gpg" appended to the filename.
 10: Clean up **/tmp**
 
 User guide:
-[WireGuard Application Setup](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-WireGuard-Application-Setup)
+[WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
 
