@@ -4,8 +4,6 @@
 
 ### External Links
 
-[SPICE Public Wiki](https://gitlab.com/Fatal016/spice-wiki-external/-/wikis/home)
-
 [SPICE Airtable](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
 
 ----
