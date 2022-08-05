@@ -53,8 +53,7 @@
    - To check for success or error, monitor **/var/log/esxupdate.log**
 
 Example complete message:
-![image1](uploads/63e24a26a28d2d03354f62468c9b02ee/image1.png)
-
+![image1](https://user-images.githubusercontent.com/105980221/183117269-19ce34f9-e783-4d90-b7ea-58dcfde54d4f.png)
 
 6. Reboot
    - Depending on the host and hardware, can take several minutes
@@ -64,8 +63,7 @@ Example complete message:
 
    - **Web UI > Host > System Information**
 
-![image2](uploads/ca4670b891f068462d9c36d3cdaa17eb/image2.png)
-
+![image2](https://user-images.githubusercontent.com/105980221/183117268-be21c283-5ad7-4f7b-a66b-e7cfd18a400c.png)
 
 REF:
 1. [How to update ESXi 6.5 using an Offline Bundle](https://community.spiceworks.com/how_to/152100-how-to-update-esxi-6-5-using-an-offline-bundle)
