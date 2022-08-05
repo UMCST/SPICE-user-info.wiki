@@ -2,8 +2,6 @@
 
 ----
 
-https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Guacamole-Admin-Guide
-
 ### External Links
 
 [SPICE Public Wiki](https://gitlab.com/Fatal016/spice-wiki-external/-/wikis/home)
