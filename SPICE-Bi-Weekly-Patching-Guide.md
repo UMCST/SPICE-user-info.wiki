@@ -1,4 +1,4 @@
-Before patching, send a message in the SPICE Discord <span style="color: green"> @CONTRIBUTOR </span> with a time that maintenance will be happening to ensure nobody is using a host that will be going down. **Try to send a message at least a couple of hours in advance.**
+Before patching, send a message in the SPICE Discord @CONTRIBUTOR with a time that maintenance will be happening to ensure nobody is using a host that will be going down. **Try to send a message at least a couple of hours in advance.**
 
 All credentials for SPICE hosts can be found in LastPass and BitWarden.
 
