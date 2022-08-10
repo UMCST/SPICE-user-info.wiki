@@ -18,7 +18,7 @@
 
 #### Setup
 
-[SPICE WireGuard Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Wireguard-Setup)
+[SPICE Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Wireguard-Setup)
 
 [SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
 
