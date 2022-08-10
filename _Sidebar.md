@@ -27,3 +27,5 @@
 [SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Guacamole-Admin-Guide)
 
 [How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/How-to-Create-a-SPICE-Wiki--Page)
+
+[GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/Git-Basics)
