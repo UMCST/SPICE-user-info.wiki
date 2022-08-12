@@ -6,7 +6,7 @@ Don’t configure any wireguard VPN while using a connection facilitated by wire
 
 1. **Document the new user** in the "Conf. info" sheet of the [Admin VPN Configuration Tracker](https://docs.google.com/spreadsheets/d/1xeszZNMTlFKA58DlzhdBRqLT4Hy6LkpmGl-1JunfnGs/edit#gid=0) spreadsheet in the SPICE shared drive. 
 
-2. **Add a peer on Wasabi (the wireguard host) using wireguard-manager.** At the time of writing, Wasabi is located at `wasabi.mapa.spicelab.org`, herein referred to as <vpnhost>, and is accessible through the jumpbox. The utilities used to maintain our wireguard connections are part of the wireguard-manager suite. Use **/usr/local/bin/wireguard-server.sh** to manage peer configurations. To quickly add a peer, run 
+2. **Add a peer on Wasabi (the wireguard host) using wireguard-manager.** At the time of writing, Wasabi is located at `wasabi.mapa.spicelab.org`, herein referred to as \<vpnhost\>, and is accessible through the jumpbox. The utilities used to maintain our wireguard connections are part of the wireguard-manager suite. Use **/usr/local/bin/wireguard-server.sh** to manage peer configurations. To quickly add a peer, run 
 `sudo /usr/local/bin/wireguard-server.sh --add`
 Otherwise, simply running the script is enough, as there is a wizard to aid the process. 
 
