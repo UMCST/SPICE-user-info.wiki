@@ -1,6 +1,6 @@
 For the duration of this guide, you will need to replace <InitName#>_ with your first initial, last name, and a zero-indexed count based on how many configurations you have. Seek assistance if you share someone else's first initial and last name.
 
-Don’t configure the wireguard VPN while using a connection facilitated by wireguard.
+Don’t configure any wireguard VPN while using a connection facilitated by wireguard.
 
 ----
 
