@@ -5,8 +5,13 @@
 [SPICE Airtable](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
 
 ----
+### SPICE User Resources
 
-### Wiki Resources
+[SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
+
+[GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/Git-Basics)
+
+### SPICE Admin Resources
 
 #### Patching
 
@@ -20,12 +25,8 @@
 
 [SPICE Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Admin-VPN-Profile-Setup)
 
-[SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
-
 #### Unsorted
 
 [SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Guacamole-Admin-Guide)
 
 [How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/How-to-Create-a-SPICE-Wiki--Page)
-
-[GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/Git-Basics)
