@@ -27,7 +27,7 @@
 
 <details><summary>Patching</summary>
 
-[SPICE Bi Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Bi-Weekly-Patching-Guide)
+[[PRIVATE] SPICE Bi Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Bi-Weekly-Patching-Guide)
 
 [SPICE On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-On-Campus-Patching-Guide)
 
