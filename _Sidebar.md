@@ -50,4 +50,6 @@
 
 [[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
 
+[[PRIVATE] Public Cloud Platform Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
+
 </details>
