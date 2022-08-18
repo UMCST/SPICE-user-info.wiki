@@ -9,4 +9,4 @@
    - You should be able to observe the provisioner0 key in this directory
 5. SSH into either instance using the following commands:
    - **Wazuh** `ssh ubuntu@kibana.epcp.spicelab.org -i provisioner0`
-   - **Elastic** `ssh ubuntu@elastic.epcp.spicelab.org -i provisioner9`
+   - **Elastic** `ssh ubuntu@elastic.epcp.spicelab.org -i provisioner0`
