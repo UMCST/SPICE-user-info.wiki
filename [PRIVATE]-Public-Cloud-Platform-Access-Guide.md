@@ -1,4 +1,4 @@
-**Note:** This is the easiest current method being used to access the various PCP instances and the method is subject to change. In fact, this method is generally considered a security risk and will likely be altered in the coming months. Therefore, as a note to SPICE contributors, ensure that this page is updated to reflect the newest method of accessing instances in the PCP.
+**Note:** This is the easiest current method being used to access the various PCP instances and the method is subject to change. In fact, this method is generally considered a security risk and not an intended access method and will likely be altered in the coming months. Therefore, as a note to SPICE contributors, ensure that this page is updated to reflect the newest method of accessing instances in the PCP.
 
 1. SSH into either **Juniper** `ssh spiceadmin@juniper.emapa.spicelab.org -p 2222` or **Garlic** `ssh spiceadmin@garlic.edcp.spicelab.org -p 2222`
 2. SSH into terraform2 `ssh spiceadmin@terraform2.epcp.spicelab.org`
