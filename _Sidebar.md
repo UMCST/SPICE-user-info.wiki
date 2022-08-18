@@ -12,7 +12,7 @@
 
 <details><summary>Setup</summary>
 
-[SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
+[[PRIVATE] SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
 
 </details>
 
