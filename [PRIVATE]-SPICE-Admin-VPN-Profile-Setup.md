@@ -25,17 +25,17 @@ This indicates the addition of the new peer was successful. Match the IP address
 
 6. In order to share the configuration with an end-user, you should encrypt it before sending it off. **Generate a passphrase to encrypt the file** with the [Bitwarden Password Generator](https://bitwarden.com/password-generator/) , and store it securely on **BitWarden Send**, not forgetting to encrypt and upload the information (which should just be the passphrase).
 
-7: **Encrypt the file in the GPG format** using the passphrase which was generated. A command which will perform this encryption is 
+7. **Encrypt the file in the GPG format** using the passphrase which was generated. A command which will perform this encryption is 
 `sudo gpg -c /etc/wireguard/clients/<InitName#>.conf`
 which will output a file of the same name with ".gpg" appended to the filename.
 
-8: **Copy the encrypted configuration file** from /etc/wireguard/clients/<InitName#>.conf.gpg to /tmp. Feel free to use the following command: `sudo cp /etc/wireguard/clients/mapa-<InitName#>-wg0.conf.gpg /tmp`
+8. **Copy the encrypted configuration file** from /etc/wireguard/clients/<InitName#>.conf.gpg to /tmp. Feel free to use the following command: `sudo cp /etc/wireguard/clients/mapa-<InitName#>-wg0.conf.gpg /tmp`
 
-9: **SCP the encrypted configuration file** to jump.mapa.spicelab.org so that you or someone else can **retrieve the configuration.** The following command may work for you, running from the jumpbox: 
+9. **SCP the encrypted configuration file** to jump.mapa.spicelab.org so that you or someone else can **retrieve the configuration.** The following command may work for you, running from the jumpbox: 
 `scp <user>@<vpnhost>:/tmp/mapa-<InitName#>-wg0.conf.gpg /tmp/`
 (Don’t miss the period at the end.)
 
-10: Clean up **/tmp**
+10. Clean up **/tmp**
 
 User guide:
 [WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-WireGuard-Application-Setup)
