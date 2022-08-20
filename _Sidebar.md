@@ -1,4 +1,4 @@
-# [Home](https://github.com/UMCST/SPICE-user-info/wiki/Scalable-and-Portable-Infrastructure-for-Cybersecurity-Education-(SPICE))
+# [Home](https://github.com/UMCST/SPICE-user-info/wiki)
 
 ### External Links
 
