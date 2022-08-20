@@ -4,7 +4,8 @@ The SPICE project was initiated during June of 2020, with supervision from UMain
 
 SPICE resources are leveraged by the UMaine Cybersecurity Team(umcst.maine.edu) in order to conduct cybersecurity lab tutorials and competition preparation activities
 
-![image1](https://user-images.githubusercontent.com/105980221/185755340-70700326-81bc-44f1-a283-ab97973dbffa.png)
+<img src="https://user-images.githubusercontent.com/105980221/185755340-70700326-81bc-44f1-a283-ab97973dbffa.png" width="851" height="551">
 
+---
 
-![image3](https://user-images.githubusercontent.com/105980221/185755345-ca9ea49d-cfc4-4964-9c97-f69d5d078c49.png)
+<img src="https://user-images.githubusercontent.com/105980221/185755345-ca9ea49d-cfc4-4964-9c97-f69d5d078c49.png" width="851" height="551">
