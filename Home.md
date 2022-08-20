@@ -1,4 +1,8 @@
-Scalable and Portable Infrastructure for Cybersecurity Education (SPICE)
+<div align="center">
+  <center>
+    <h1>Scalable and Portable Infrastructure for Cybersecurity Education (SPICE)</h1>
+  </center>
+</div>
 
 SPICE is a flexible, remotely accessible infrastructure that leverages public cloud, data center, and portable computing resources. It was developed to support a variety of cybersecurity education activities. 
 
