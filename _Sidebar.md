@@ -1,11 +1,10 @@
 # [Home](https://github.com/UMCST/SPICE-user-info/wiki)
 
-### External Links
+### User External Links
 
-[SPICE Inventory(Airtable)](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
+[SPICE VMconsole](vmconsole.edcp.spicelab.org)
 
-[SPICE Project Management(Trello)](https://trello.com/b/HueaxTMI/spice-phase-v)
-
+[SPICE VDI console](http://console.spicelab.org)
 ----
 
 ### SPICE User Resources
@@ -58,3 +57,11 @@
 [[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
 
 </details>
+
+### Admin External Links
+
+[SPICE Inventory(Airtable)](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
+
+[SPICE Project Management(Trello)](https://trello.com/b/HueaxTMI/spice-phase-v)
+
+----
