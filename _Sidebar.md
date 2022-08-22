@@ -12,7 +12,7 @@
 
 <details><summary>Setup</summary>
 
-[[PRIVATE] SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
+[[PUBLIC] SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
 
 </details>
 
@@ -37,19 +37,24 @@
 </details>
 
 
-<details><summary>Setup</summary>
+<details><summary>Admin Access & Management </summary>
 
 [[PRIVATE] SPICE Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
+
+[[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
+
+[[PRIVATE] SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Guacamole-Admin-Guide)
+
+</details>
+
+<details><summary>SPICE platforms</summary>
+
 
 </details>
 
 
 <details><summary>Unsorted</summary>
 
-[[PRIVATE] SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Guacamole-Admin-Guide)
-
 [[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
-
-[[PRIVATE] Public Cloud Platform Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
 
 </details>
