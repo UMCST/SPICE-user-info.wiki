@@ -2,9 +2,9 @@
 
 ### External Links
 
-[SPICE Airtable](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
+[SPICE Inventory(Airtable)](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide)
 
-[SPICE Trello](https://trello.com/b/HueaxTMI/spice-phase-v)
+[SPICE Project Management(Trello)](https://trello.com/b/HueaxTMI/spice-phase-v)
 
 ----
 
