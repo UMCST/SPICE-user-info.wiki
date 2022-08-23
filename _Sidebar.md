@@ -5,6 +5,7 @@
 [SPICE VMconsole](vmconsole.edcp.spicelab.org)
 
 [SPICE VDI console](http://console.spicelab.org)
+
 ----
 
 ### SPICE User Resources
