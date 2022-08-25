@@ -8,6 +8,7 @@ Release binaries: https://github.com/traefik/traefik/releases
 
 
 **Traefik configuration on revwebproxy0.dcp.spicelab.org**
+
 binary in: /opt/traefik/
 Default configs location: /etc/traefik/
 Service unit: /etc/systemd/system/traefik.service
