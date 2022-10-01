@@ -4,6 +4,8 @@
 
 [SPICE VDI console](http://console.spicelab.org)
 
+[SPICE research website](https://ece.umaine.edu/spice)
+
 ### SPICE User Resources
 
 <details><summary>Setup</summary>
