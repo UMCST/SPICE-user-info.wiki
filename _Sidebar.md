@@ -49,6 +49,8 @@
 
 [[PRIVATE] SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Guacamole-Admin-Guide)
 
+[[PRIVATE] SPICE Public Cloud Platform Instance](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
+
 </details>
 
 <details><summary>SPICE platforms</summary>
