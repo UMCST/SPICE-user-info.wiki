@@ -1,6 +1,6 @@
 # Hosting Locations
-Core SPICE Infrastructure is hosted in Ohio
-SPICE supported instances(for clients such as UMCST, courses, research, etc) in Virginia
+- Core SPICE Infrastructure is hosted in Ohio
+- SPICE supported instances(for clients such as UMCST, courses, research, etc) in Virginia
 
 # When creating an EC2 instance:
 - Use official Canonical Ubuntu 20.04 or 22.04
