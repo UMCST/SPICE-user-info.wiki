@@ -2,8 +2,6 @@
 
 ### SPICE User External Links
 
-[SPICE VMconsole](https://vmconsole.edcp.spicelab.org)
-
 [SPICE VDI console](http://console.spicelab.org)
 
 ### SPICE User Resources
