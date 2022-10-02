@@ -4,7 +4,7 @@
   </center>
 </div>
 
-After thoroughly reviewing any relevant wiki articles, please send support requests to the [form][https://forms.gle/4AYfuqEsbSvGMCdP6]. If you have any questions, please contact um.spicelab@maine.edu
+After thoroughly reviewing any relevant wiki articles, please send support requests to the [form](https://forms.gle/4AYfuqEsbSvGMCdP6). If you have any questions, please contact um.spicelab@maine.edu
 
 SPICE is a flexible, remotely accessible infrastructure that leverages public cloud, data center, and portable computing resources. It was developed to support a variety of cybersecurity education activities. 
 
