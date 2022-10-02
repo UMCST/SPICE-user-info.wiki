@@ -9,7 +9,7 @@
 ## Page Guidelines:
 1. All command segments are to be displayed as `code`
 2. All filepaths are to be **bolded**
-3. Steps are to be formatted with numbers, if nested steps are required, these are to be displayed with bullets
+3. Steps are to be formatted with numbers, if nested steps are required, these are to be displayed with letters.
 4. Otherwise refer to other pages on the wiki for other formatting standards
 5. If you notice formatting inconsistencies between pages, fix them, and add a step to this page (if it doesn't already exist) indicating what must be done to remain in-line with that new formatting directive
 
