@@ -14,8 +14,17 @@ Note: In order to connect to the SPICE VMConsole, your network connection must m
 Once one of these conditions is met, access to the SPICE VMConsole should be available. You can access the VMConsole via
 VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the following steps:
 1: Go to File > Connect to Server...
+<div>
+    <img src="https://user-images.githubusercontent.com/105980221/193833285-e0e040cc-9361-46c2-b375-a213b2ffb355.png" width="300" height="175">
+</div>
+
 2: Enter the server name: **vmconsole.edcp.spicelab.org** followed by your AD username and password in their respective fields
+
+<div>
+    <img src="https://user-images.githubusercontent.com/105980221/193833283-5310e2e8-aa45-46e1-ae9f-7ee30e62a139.png" width="300" height="150">
+</div>
    - If met with a certificate warning, select "don't show", and then "continue"
+
    - A successful connection should look like this:
 
 # Tips:
