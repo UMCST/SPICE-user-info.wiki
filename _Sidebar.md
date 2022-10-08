@@ -8,15 +8,17 @@
 
 ### SPICE User Resources
 
+[SPICE vmconsole connection guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
+
 <details><summary>Setup</summary>
 
-[[PUBLIC] SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
+[SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
 
 </details>
 
 <details><summary>Knowledge Base</summary>
 
-[[PUBLIC] GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
+[GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
 
 </details>
 
