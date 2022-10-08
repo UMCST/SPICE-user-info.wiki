@@ -1,8 +1,10 @@
 # VMware software:
-In order to access the SPICE vmconsole, VMware Workstation or VMware Fusion are required. Software can be downloaded at vmware.com, and academic-use licensing can be aquired at no cost for students and staff of UMaine via UM-CSEC's VMware Academic Program(VMAP) Subscription. Access to UM-CSEC's VMAP may be requested via um.spicelab@maine.edu
+In order to access the SPICE VMconsole, VMware Workstation Pro or VMware Fusion Pro are required(NOTE: "player" versions will not allow connection to vmconsole). 
+
+Software can be downloaded at vmware.com, and academic-use licensing can be acquired at no cost for students and staff of UMaine via UM-ACSEC's VMware Academic Program(VMAP) Subscription. Access to UM-ACSEC's VMAP may be requested via um.spicelab@maine.edu
 
 # Access:
-Note: In order to connect to the SPICE VMConsole, your network connection must meet one of the following conditions.
+Note: In order to connect to the SPICE VMconsole, your network connection must meet one of the following conditions.
 1. If on-campus you must meet one of the following conditions:
    - Connected to Eduroam wireless
    - Have a hardline connection to the UMaine System Network (Ethernet)
@@ -11,7 +13,7 @@ Note: In order to connect to the SPICE VMConsole, your network connection must m
 
 ---
 
-Once one of these conditions is met, access to the SPICE VMConsole should be available. You can access the VMConsole via
+Once one of these conditions is met, access to the SPICE VMconsole should be available. You can access the VMConsole via
 VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the following steps:
 1: Go to File > Connect to Server...
 <div>
