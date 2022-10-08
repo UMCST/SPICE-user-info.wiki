@@ -30,4 +30,4 @@ VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the fo
    - A successful connection should look like this:
 
 # Tips:
-- Use Edit > Paste to copy data into a virtual machine
+- To copy data into a virtual machine, select the field you want to enter text into on the VM, then use Edit > Paste 
