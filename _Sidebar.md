@@ -20,6 +20,8 @@
 
 [GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
 
+[VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
+
 </details>
 
 ----
@@ -37,8 +39,6 @@
 [[PRIVATE] SPICE Bi Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Bi-Weekly-Patching-Guide)
 
 [[PRIVATE] SPICE On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-On-Campus-Patching-Guide)
-
-[[PRIVATE] SPICE vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
 
 </details>
 
