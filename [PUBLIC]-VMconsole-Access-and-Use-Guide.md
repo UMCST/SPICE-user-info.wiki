@@ -28,6 +28,12 @@ VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the fo
    - If met with a certificate warning, select "don't show", and then "continue"
 
    - A successful connection should look like this:
+<div align="center">
+  <center>
+    <img src="https://user-images.githubusercontent.com/105980221/197819196-04039e81-865e-40d4-a385-60f5167c9aa9.png" width="851" height="551">
+  </center>
+</div>
+
 
 # Tips:
 - To copy text into a virtual machine, select the field you want to enter text into on the VM, then use Edit > Paste 
