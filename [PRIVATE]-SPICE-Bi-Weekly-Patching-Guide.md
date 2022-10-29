@@ -1,8 +1,8 @@
-Before patching, send a message in the SPICE Discord @CONTRIBUTOR with a time that maintenance will be happening to ensure nobody is using a host that will be going down. **Try to send a message at least a couple of hours in advance.**
+Before patching, send a message in the SPICE Discord @CONTRIBUTOR with a time that maintenance will be happening to ensure no one is using a host that will be going down. **Send the message at least 5 minutes in advance of starting.**
 
-All credentials for SPICE hosts can be found in LastPass and BitWarden.
+All credentials for SPICE hosts can be found in BitWarden.
 
-[Wireguard setup can be found here](https://gitlab.com/Fatal016/spice-wiki/-/wikis/SPICE-Wireguard-Setup)
+[Admin VPN setup can be found here](https://github.com/UMCST/SPICE-user-info/wiki/)
 
 ----
 
@@ -11,9 +11,12 @@ All credentials for SPICE hosts can be found in LastPass and BitWarden.
 
     - the [SPICE Main Inventory Airtable](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide) 
 
-    - the [SPICE-autopatching](https://github.com/UMCST/SPICE-autopatching) GitHub repo web page
+    - the [SPICE-autopatching](https://github.com/UMCST/SPICE-autopatching) GitHub README page
 
-2. Make sure you are connected through a jumpbox external connection while patching **DO NOT patch via the WireGuard VPN** 
+
+2. Make sure you are connected through a jumpbox external connection while patching 
+
+  **DO NOT patch via the Admin VPN** 
    
    Connection example: `ssh spiceadmin@<garlic/juniper>.e<dcp/mapa>.spicelab.org -p <2222>` 
 
@@ -22,11 +25,16 @@ All credentials for SPICE hosts can be found in LastPass and BitWarden.
 3. ssh into tarragon from the jumpbox 
 
 4. Prepare to patch! 
-   - All patching should be done through a tmux session on the jumpbox Locate the autopatching playbook(in the home directory of spiceadmin) 
 
-   - Verify that all hosts in the inventory.ini file are available to be patched at this time 
+   **NOTE**: All patching should be done within a tmux session on the jumpbox 
 
-   - Run the autopatching playbook 
+   (a) Locate the autopatching playbook(in the home directory of spiceadmin) 
+
+   (b) Verify that all hosts in the inventory.ini file are available to be patched at this time 
+
+   (c) Run the autopatching prechecks playbook to verify there are no active Admin VPN sessions, 
+
+   (d) Run the autopatching playbook 
 
    - If a host did not reboot, check to see if it has been rebooted in the last 30 days. If not, reboot the host. 
 5. Record the output in the patching form 
@@ -42,4 +50,4 @@ All credentials for SPICE hosts can be found in LastPass and BitWarden.
 8. Before sending off the form, update the airtable records for each host 
    - Under “TASK: linux reboot if needed” , if any have not “skipped” , then they were rebooted, and need the airtable record updated for that 
 
-9. Make sure any essential services, Wireguard, Kibana, etc. are working properly by actually using them, not just running systemctl status
+9. Make sure any essential services, Wireguard, Wazuh, etc. are working properly via their user interface
