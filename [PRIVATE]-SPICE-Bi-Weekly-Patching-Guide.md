@@ -6,7 +6,7 @@ All credentials for SPICE hosts can be found in BitWarden.
 
 ----
 
-1. Start your patching journey by opening up... 
+1. Start the patching journey by opening up... 
     - the [SPICE Bi-Weekly Patching Form](https://forms.gle/rcJVsGJc2MdASRvC8) 
 
     - the [SPICE Main Inventory Airtable](https://airtable.com/appOyKJqmJ537385C/tbl9fvRLAEuFpOqRy/viwdGFbvveXH2OHZg?blocks=hide) 
@@ -14,15 +14,15 @@ All credentials for SPICE hosts can be found in BitWarden.
     - the [SPICE-autopatching](https://github.com/UMCST/SPICE-autopatching) GitHub README page
 
 
-2. Make sure you are connected through a jumpbox external connection while patching 
+2. Make sure to connect through an admin jumpbox external connection while patching 
 
   **DO NOT patch via the Admin VPN** 
    
    Connection example: `ssh spiceadmin@<garlic/juniper>.e<dcp/mapa>.spicelab.org -p <2222>` 
 
-   Connections to emapa and edcp addresses are only allowed on campus, or off campus via the UMS Remote Access VPN(Viscosity client on macOS/Windows)
+   **NOTE:** Connections to emapa and edcp addresses are only allowed on campus, or off campus via the UMS Remote Access VPN(Viscosity client on macOS/Windows)
 
-3. ssh into tarragon from the jumpbox 
+3. ssh into tarragon from the admin jumpbox 
 
 4. Prepare to patch! 
 
