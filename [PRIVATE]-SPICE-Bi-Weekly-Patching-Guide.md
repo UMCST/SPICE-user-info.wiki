@@ -32,7 +32,16 @@ All credentials for SPICE hosts can be found in BitWarden.
 
    (b) Verify that all hosts in the inventory.ini file are available to be patched at this time 
 
-   (c) Run the autopatching prechecks playbook to verify there are no active Admin VPN sessions, 
+   (c) Run the autopatching prechecks playbook to verify the following:
+   - There are no active Admin VPN sessions
+
+   - There are no users logged in
+
+   - There are no active tmux sessions
+
+   - The system doesn't require a reboot
+
+     The playbook will present this information, if found, near the end of its execution.
 
    (d) Run the autopatching playbook 
 
