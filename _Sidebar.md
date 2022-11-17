@@ -47,7 +47,7 @@
 
 [[PRIVATE] SPICE Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
 
-[[PRIVATE] SPICE Ansible + YAML Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Ansible---YAML-Getting-Started-Guide)
+[[PRIVATE] SPICE Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Ansible-Getting-Started-Guide)
 
 [[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
 
