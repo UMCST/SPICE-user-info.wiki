@@ -14,6 +14,8 @@
 
 [SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
 
+[VMware Academic Setup](https://github.com/UMCST/SPICE-user-info/wiki/VMware-Academic-Setup)
+
 </details>
 
 <details><summary>Knowledge Base</summary>
