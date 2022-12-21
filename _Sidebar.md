@@ -32,6 +32,12 @@
 
 [SPICE Project Management(Trello)](https://trello.com/b/HueaxTMI/spice-phase-v)
 
+[SPICE Calendar](https://calendar.google.com/calendar/embed?src=c_738se52avt5rs5r67bg75ekuu0%40group.calendar.google.com&ctz=America%2FNew_York)
+
+[SPICE Zoom](https://maine.zoom.us/j/87561408907?pwd=LytLYkE2SUFoY3dTb0JDUEpqREoxUT09)
+
+
+
 ### SPICE Admin Resources
 
 <details><summary>Patching</summary>
