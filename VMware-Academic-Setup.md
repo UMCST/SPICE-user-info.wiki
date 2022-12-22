@@ -80,6 +80,7 @@ Here is the Workstation Pro Link : [Workstation Pro for Windows or Linux](https:
 </div>
 
   2. If you have macOS, download VMware Fusion Pro
+
 Here is the Fusion Pro : [Fusion Pro for MacOS](https://www.vmware.com/products/fusion/fusion-evaluation.html)
 <div align="center">
   <center>
