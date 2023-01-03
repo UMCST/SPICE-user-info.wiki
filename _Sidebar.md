@@ -24,6 +24,8 @@
 
 [VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
 
+[SPICE Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Ansible-Getting-Started-Guide)
+
 </details>
 
 ----
