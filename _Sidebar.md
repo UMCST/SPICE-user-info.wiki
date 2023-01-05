@@ -78,6 +78,7 @@
 [[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
 
 [[PRIVATE] Contributor Onboarding Items](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Contributor-Onboarding-Items)
-</details>
 
+[[SPICE Admin Automation](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Admin-Automation)]
+</details>
 
