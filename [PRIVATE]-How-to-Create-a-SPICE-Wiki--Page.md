@@ -39,7 +39,7 @@ Text Modifiers:
 
 `code`
 <p>`code`</p>
-**bold**
+<code>**bold**</code>
 `**bold**`
 _italics_
 `_italics_`
