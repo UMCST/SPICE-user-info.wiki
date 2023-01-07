@@ -38,7 +38,7 @@ The code will look like this
 2. The code for a center aligned image looks like this
 <p><code><div align="center">
   <center>
-    <img src="https://user-images.githubusercontent.com/79597328/208985165-67a88936-da2d-4d95-8729-b770044b966b.png" width="512" height="219">
+    <img src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG" width="512" height="219">
   </center>
 </div></code></p>
 
