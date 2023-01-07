@@ -23,7 +23,9 @@ How to Include Images on Pages method 1:
 
 How to Include Images on Pages method 2:
 1. Drag image to the edit page window
+
 The code will look like this
+
 `![SPICE Logo](https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG)`
 
 2. 
