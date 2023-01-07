@@ -30,16 +30,22 @@ The code will look like this
 
 ----
 ### Alignment
+If you want to center an image you will need the url from method 1 or url from method 2 above
+
+
 
 #### Center
-1. If you want to center an image you will need the url from method 1 or url from method 2 above
 
-`https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG`
+<p align="center">
+  <img width="460" height="300" src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG">
+</p>
 
-2. The code for a center aligned image looks like this
+```
+<p align="center">
+  <img width="460" height="300" src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG">
+</p>
+```
 
-
-![align image code](https://user-images.githubusercontent.com/79597328/211173234-12d8b530-1ca7-4096-9b56-063b85a773d2.PNG)
 
 #### Left Align
 
