@@ -27,11 +27,11 @@ How to Include Images on Pages (most straightforward way known):
 
 Section Headers:
 ### Big
-'###'
-## Bigger       
-'##' 
-# Biggest       
-'#'
+`### Big`
+## Bigger
+`## Bigger`
+# Biggest
+`# Biggest`
 
 ----
 
