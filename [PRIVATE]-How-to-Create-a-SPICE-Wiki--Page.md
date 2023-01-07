@@ -15,12 +15,18 @@
 
 ## Tips and Tricks/Formatting Methods
 
-How to Include Images on Pages (most straightforward way known):
+How to Include Images on Pages method 1:
 1. Save images to your computer
 2. Mouse over to issue tab in Github
 3. Select new issue and add your files to the body of the issue
 4. Copy the links produced by your images and paste them into your wiki page
 
+How to Include Images on Pages method 2:
+1. Drag image to the edit page window
+The code will look like this
+`![SPICE Logo](https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG)`
+
+2. 
 ----
 
 ### Below are most if not all of the formatting modifiers you will need to create a page.
