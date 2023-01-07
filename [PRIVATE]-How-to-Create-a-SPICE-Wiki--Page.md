@@ -54,10 +54,10 @@ Steps (Indentation of bullets is based on number of space, 3 spaces are needed b
    - second
 2. Second
 
-`1. First`
+<p><code>`1. First`
 `   - first`
 `   - second`
-`2. Second`
+`2. Second`</code></p>
 
 ----
 
