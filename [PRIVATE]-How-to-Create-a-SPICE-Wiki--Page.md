@@ -38,7 +38,7 @@ Section Headers:
 Text Modifiers:
 
 `code`
-`/`code/``
+`\`code\``
 **bold**
 `**bold**`
 _italics_
