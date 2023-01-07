@@ -31,6 +31,7 @@ The code will look like this
 ----
 ### Alignment
 
+#### Center
 1. If you want to center an image you will need the url from method 1 or url from method 2 above
 
 `https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG`
@@ -39,6 +40,23 @@ The code will look like this
 
 
 ![align image code](https://user-images.githubusercontent.com/79597328/211173234-12d8b530-1ca7-4096-9b56-063b85a773d2.PNG)
+
+#### Left Align
+
+<img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG">
+
+This is the code you need to align images to the left:
+```
+<img align="left" width="100" height="100" src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG">
+```
+
+#### Right Align
+<img align="right" width="100" height="100" src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG">
+
+This is the code you need to align images to the right:
+```
+<img align="right" width="100" height="100" src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG">
+```
 
 ----
 
