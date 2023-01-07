@@ -37,11 +37,6 @@ The code will look like this
 
 2. The code for a center aligned image looks like this
 
-<div align="center">
-  <center>
-    <img src="https://user-images.githubusercontent.com/79597328/211173217-d56545b7-904d-4bff-a818-aa9d586396b4.PNG" width="512" height="219">
-  </center>
-</div>
 
 ![align image code](https://user-images.githubusercontent.com/79597328/211173234-12d8b530-1ca7-4096-9b56-063b85a773d2.PNG)
 
