@@ -43,6 +43,8 @@ The code will look like this
   </center>
 </div>
 
+![align image code](https://user-images.githubusercontent.com/79597328/211173234-12d8b530-1ca7-4096-9b56-063b85a773d2.PNG)
+
 ----
 
 ### Below are most if not all of the formatting modifiers you will need to create a page.
