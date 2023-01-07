@@ -26,9 +26,12 @@ How to Include Images on Pages (most straightforward way known):
 ### Below are most if not all of the formatting modifiers you will need to create a page.
 
 Section Headers:
-### Big         '###'
-## Bigger       '##' 
-# Biggest       '#'
+### Big
+'###'
+## Bigger       
+'##' 
+# Biggest       
+'#'
 
 ----
 
