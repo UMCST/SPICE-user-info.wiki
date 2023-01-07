@@ -28,7 +28,16 @@ The code will look like this
 
 `![SPICE Logo](https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG)`
 
+
+***
+
+
+1. If you want to center the image you will need the url from method 1 or url from method 2
+
+`https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG`
+
 2. 
+
 ----
 
 ### Below are most if not all of the formatting modifiers you will need to create a page.
