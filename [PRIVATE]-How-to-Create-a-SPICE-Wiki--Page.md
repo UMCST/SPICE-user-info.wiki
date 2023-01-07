@@ -39,7 +39,7 @@ The code will look like this
 <p><code>
 /<div align="center">
   <center>
-    <img src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG" width="512" height="219">
+    /<img src="https://user-images.githubusercontent.com/79597328/211172807-4e12516a-727b-4f93-bac1-f2def4029c8e.PNG" width="512" height="219">
   </center>
 </div>
 </code></p>
