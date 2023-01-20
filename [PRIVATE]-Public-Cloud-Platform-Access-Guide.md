@@ -8,6 +8,8 @@ General Guidelines:
    - **ACGJump0** `ssh spiceadmin@acgjump0.spice.um.maine.edu`
 
 ## Hosts that you need to go through a jumpbox to access ##
-- ACG Wazuh Elastic (wz-elastic0.epcp.spicelab.org)
-- ACG Wazuh Manager (wz-manager0.epcp.spicelab.org)
-- Terraform2 (terraform2.epcp.spicelab.org)
+- Through ACGJump0
+   - ACG Wazuh Elastic (wz-elastic0.epcp.spicelab.org)
+   - ACG Wazuh Manager (wz-manager0.epcp.spicelab.org)
+- Through Juniper or Garlic
+   - Terraform2 (terraform2.epcp.spicelab.org)
