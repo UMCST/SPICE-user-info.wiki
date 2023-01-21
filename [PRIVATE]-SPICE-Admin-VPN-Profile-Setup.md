@@ -11,7 +11,8 @@ Don’t configure any wireguard VPN while using a connection facilitated by wire
 Otherwise, simply running the script is enough, as there is a wizard to aid the process. 
 
 3. Once you have added the new peer, **verify that the configuration is similar** to others before it by checking the wasabi directory /etc/wireguard/clients. Expect to see differences in the name, the address, the listenport, the private key, and the preshared key lines. Do not compare to the tester configs. Compare to one of the test configs. Use the following command: 
-`sudo diff /etc/wireguard/clients/mapa-<InitName#>-wg0.conf /etc/wireguard/clients/mapa-<InitName#>-wg0.conf` 
+
+`sudo diff /etc/wireguard/clients/mapa-tester0-wg0.conf /etc/wireguard/clients/mapa-<InitName#>-wg0.conf` 
 
 4. If you have verified the presence and correctness of your configuration, verify that there are no users connected (look for a “latest handshake” within the last 30 seconds) using 
 `sudo wg show`
