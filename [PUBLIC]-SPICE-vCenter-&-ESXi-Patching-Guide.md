@@ -30,8 +30,15 @@
 
 ----
 
-**Option 1:** Direct internet connection, 
-[TinkerTry.com](https://TinkerTry.com) has updated commands
+**Option 1:** Direct internet connection
+The following have commands generated for different patch releases:
+ 
+[v-front ESXi patch tracker](https://esxi-patches.v-front.de/)
+
+[TinkerTry.com](https://TinkerTry.com)
+
+When the use of a web proxy is needed:
+
 `web proxy config –proxy=http://<proxy-url:port>`
 
 1. Ensure prerequisites are in place
