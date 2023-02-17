@@ -1,11 +1,10 @@
 ### Commands
 1. sudo cfdisk
-
-  * select the correct partition (probably sda3) 
-  * select resize 
-  * select write 
-  * confirm write
-  * quit
+   1. select the correct partition (probably sda3) 
+   2. select resize 
+   3. select write 
+   4. confirm write
+   5. quit
 2. sudo pvresize /dev/sda3
 3. Extend LVM
 4. Ubuntu installer default: 
