@@ -43,11 +43,8 @@
 5. sudo df -h
 
 #### Windows
-1. Disk Management
-2. Computer Management
-3. Right-Click on "Volume"
-4. Select "Extend Volume"
-5. Instead of rebooting
-    1. In Computer Management
-    2. Right-Click "Disk Manageent"
-    3. Click "Rescan Disks"
+1. Bring up run prompt with WinKey + R, type "diskmgmt.msc" and press enter
+2. Right-Click on primary volume (Likely C:) and select "Extend Volume..." option
+3. Bring up run prompt again with WinKey + R, type "compmgmt.msc" and press enter
+4. Right-Click "Disk Management" under "Storage" in the Computer Management Panel on the left side of the window
+5. Click "Rescan Disks"
