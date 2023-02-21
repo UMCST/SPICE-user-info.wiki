@@ -26,22 +26,21 @@
 
 ### Commands
 #### Linux
-1. sudo cfdisk
-   1. select the correct partition (probably sda3) 
-   2. select resize 
-   3. select write 
-   4. confirm write
-   5. quit
-2. sudo pvresize /dev/sda3
-3. Extend LVM
-4. Ubuntu installer default: 
-5. sudo lvextend -l +100%FREE “/dev/ubuntu-vg/ubuntu-lv”
-6. Oracle Linux installer default:
-7. sudo lvextend -l +100%FREE “/dev/ol/root”
-8. Resize FS
-9. Ubuntu: sudo resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
-10. Oracle Linux: sudo xfs_growfs /
-11. sudo df -h
+1. Add new disk space to partition
+   * sudo cfdisk
+      * select the correct partition (probably sda3) 
+      * select resize 
+      * select write 
+      * confirm write
+      * quit
+2. sudo pvresize /dev/\<name of partition\> (probably sda3)
+3. Extend LVM (Command may differ if LVM configuration is not installer default which is unlikely)
+   * Ubuntu: sudo lvextend -l +100%FREE “/dev/ubuntu-vg/ubuntu-lv”
+   * Oracle Linux: sudo lvextend -l +100%FREE “/dev/ol/root”
+4. Resize FS
+   * Ubuntu: sudo resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
+   * Oracle Linux: sudo xfs_growfs /
+5. sudo df -h
 
 #### Windows
 1. Disk Management
