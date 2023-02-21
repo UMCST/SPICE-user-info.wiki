@@ -46,7 +46,7 @@
 1. Disk Management
 2. Computer Management
 3. Right-Click on "Volume"
-4. click on "Extend Volume"
+4. Select "Extend Volume"
 5. Instead of rebooting
     1. In Computer Management
     2. Right-Click "Disk Manageent"
