@@ -2,9 +2,9 @@
 * To be safe, power off the Guest OS before performing the following steps. Only power the machine back up after everything that needs to be done on the hypervisor side has been done. 
 
 * A logical disk expansion can only be performed on a Virtual Machine without existing snapshots, so ensure that all previous snapshots have been deleted. The steps to do so follow:
-   - Locate your VM in the Library menu on the left side of the panel
-   - Right click the VM and then mouse over to Snapshot > Snapshot Manager
-   - For each of the snapshots displayed in the manager, select them and then click the delete button located at the edge of the menu
+   1. Locate your VM in the Library menu on the left side of the panel
+   2. Right click the VM and then mouse over to Snapshot > Snapshot Manager
+   3. For each of the snapshots displayed in the manager, select them and then click the delete button located at the edge of the menu
       - Repeat until there are no more snapshots and the origin-dot is directly pointing to the "You Are Here" target
 
 * Lastly, ensure that you follow the series of steps below that correspond with the OS that you are working with.
