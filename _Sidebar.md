@@ -26,7 +26,7 @@
 
 [[PUBLIC] VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
 
-[[PUBLIC] Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Ansible-Getting-Started-Guide)
+[[PUBLIC] Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Ansible-Getting-Started-Guide)
 
 [[PUBLIC] VMConsole Connection Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
 
@@ -48,7 +48,7 @@
 
 <details><summary>Patching</summary>
 
-[[PRIVATE] Bi-Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Bi-Weekly-Patching-Guide)
+[[PRIVATE] Bi-Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Bi-Weekly-Patching-Guide)
 
 [[PRIVATE] On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-On-Campus-Patching-Guide)
 
@@ -57,7 +57,7 @@
 
 <details><summary>Admin Access & Management </summary>
 
-[[PRIVATE] Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
+[[PRIVATE] Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Admin-VPN-Profile-Setup)
 
 [[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
 
@@ -77,7 +77,7 @@
 
 [[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
 
-[[PRIVATE] Contributor Onboarding Items](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Contributor-Onboarding-Items)
+[[PRIVATE] Contributor Onboarding Items](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Contributor-Onboarding-Items)
 
-[[PRIVATE] Admin Automation](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Admin-Automation)
+[[PRIVATE] Admin Automation](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Admin-Automation)
 </details>
