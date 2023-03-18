@@ -12,9 +12,9 @@
 
 <details><summary>Setup</summary>
 
-[[PRIVATE] SPICE | WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
+[[PUBLIC] SPICE | WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
 
-[[PRIVATE] SPICE | VMware Academic Setup](https://github.com/UMCST/SPICE-user-info/wiki/VMware-Academic-Setup)
+[[PUBLIC] SPICE | VMware Academic Setup](https://github.com/UMCST/SPICE-user-info/wiki/VMware-Academic-Setup)
 
 </details>
 
