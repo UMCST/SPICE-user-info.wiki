@@ -6,6 +6,8 @@
 
 [SPICE research website](https://ece.umaine.edu/spice)
 
+
+
 ### SPICE User Resources
 
 [[PUBLIC] VMConsole Connection Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
