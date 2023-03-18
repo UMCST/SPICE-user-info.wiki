@@ -8,21 +8,21 @@
 
 ### SPICE User Resources
 
-[SPICE vmconsole connection guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
+[[PUBLIC] SPICE | VMConsole Connection Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
 
 <details><summary>Setup</summary>
 
-[SPICE WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
+[[PRIVATE] SPICE | WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
 
-[VMware Academic Setup](https://github.com/UMCST/SPICE-user-info/wiki/VMware-Academic-Setup)
+[[PRIVATE] SPICE | VMware Academic Setup](https://github.com/UMCST/SPICE-user-info/wiki/VMware-Academic-Setup)
 
 </details>
 
 <details><summary>Knowledge Base</summary>
 
-[VM Logical Disk Expansion Guide](https://github.com/UMCST/SPICE-user-info/wiki/VM-Logical-Disk-Expansion)
+[[PUBLIC] SPICE | VM Logical Disk Expansion Guide](https://github.com/UMCST/SPICE-user-info/wiki/VM-Logical-Disk-Expansion)
 
-[GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
+[[PUBLIC] SPICE | GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
 
 [VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
 
@@ -42,28 +42,26 @@
 
 [SPICE Zoom](https://maine.zoom.us/j/87561408907?pwd=LytLYkE2SUFoY3dTb0JDUEpqREoxUT09)
 
-
-
 ### SPICE Admin Resources
 
 <details><summary>Patching</summary>
 
-[[PRIVATE] SPICE Bi Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Bi-Weekly-Patching-Guide)
+[[PRIVATE] SPICE | Bi-Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Bi-Weekly-Patching-Guide)
 
-[[PRIVATE] SPICE On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-On-Campus-Patching-Guide)
+[[PRIVATE] SPICE | On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-On-Campus-Patching-Guide)
 
 </details>
 
 
 <details><summary>Admin Access & Management </summary>
 
-[[PRIVATE] SPICE Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
+[[PRIVATE] SPICE | Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
 
-[[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
+[[PRIVATE] SPICE | Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
 
-[[PRIVATE] SPICE Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Guacamole-Admin-Guide)
+[[PRIVATE] SPICE | Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Guacamole-Admin-Guide)
 
-[[PRIVATE] SPICE PCP Instance Guidelines](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-PCP-instance-guidelines)
+[[PRIVATE] SPICE | PCP Instance Guidelines](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-PCP-instance-guidelines)
 
 </details>
 
@@ -75,10 +73,10 @@
 
 <details><summary>Unsorted</summary>
 
-[[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
+[[PRIVATE] SPICE | How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
 
-[[PRIVATE] Contributor Onboarding Items](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Contributor-Onboarding-Items)
+[[PRIVATE] SPICE | Contributor Onboarding Items](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Contributor-Onboarding-Items)
 
-[[SPICE Admin Automation](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Admin-Automation)]
+[[PRIVATE] SPICE | Admin Automation](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Admin-Automation)
 </details>
 
