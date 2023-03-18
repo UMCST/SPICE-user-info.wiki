@@ -20,6 +20,8 @@
 
 <details><summary>Knowledge Base</summary>
 
+[VM Logical Disk Expansion Guide](https://github.com/UMCST/SPICE-user-info/wiki/VM-Logical-Disk-Expansion)
+
 [GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
 
 [VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
@@ -56,8 +58,6 @@
 <details><summary>Admin Access & Management </summary>
 
 [[PRIVATE] SPICE Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Admin-VPN-Profile-Setup)
-
-[[PRIVATE] SPICE Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Ansible-Getting-Started-Guide)
 
 [[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
 
