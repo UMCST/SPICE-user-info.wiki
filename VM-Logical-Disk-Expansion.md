@@ -28,11 +28,11 @@
 #### Linux
 1. Add new disk space to partition
    * sudo cfdisk
-      * select the correct partition (probably sda3) 
-      * select resize 
-      * select write 
-      * confirm write
-      * quit
+      1. select the correct partition (probably sda3) 
+      2. select resize 
+      3. select write 
+      4. confirm write
+      5. quit
 2. sudo pvresize /dev/\<name of partition\> (probably sda3)
 3. Extend LVM (Command may differ if LVM configuration is not installer default which is unlikely)
    * Ubuntu: sudo lvextend -l +100%FREE “/dev/ubuntu-vg/ubuntu-lv”
@@ -40,7 +40,7 @@
 4. Resize FS
    * Ubuntu: sudo resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv
    * Oracle Linux: sudo xfs_growfs /
-5. sudo df -h
+5. df -h
 
 #### Windows
 1. Bring up run prompt with WinKey + R, type "diskmgmt.msc" and press enter
