@@ -12,13 +12,17 @@
 
 <details><summary>Setup</summary>
 
-[[PUBLIC] WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
+[[PUBLIC] WireGuard Application Setup Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-WireGuard-Application-Setup-Guide)
 
-[[PUBLIC] VMware Academic Setup](https://github.com/UMCST/SPICE-user-info/wiki/VMware-Academic-Setup)
+[[PUBLIC] VMware Academic Setup Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VMware-Academic-Setup-Guide)
 
 </details>
 
 <details><summary>Knowledge Base</summary>
+
+[[PUBLIC] Wazuh Elast Distributed Deployment Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Wazuh-Elastic-Distributed-Deployment-Guide)
+
+[[PUBLIC] VMWare Tools Deployment Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VMware-Tools-Deployment-Guide)
 
 [[PUBLIC] TMUX Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Tmux-Guide)
 
@@ -26,15 +30,15 @@
 
 [[PUBLIC] Reverse Web Proxy Management](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Reverse-Web-Proxy-Management)
 
-[[PUBLIC] VM Logical Disk Expansion Guide](https://github.com/UMCST/SPICE-user-info/wiki/VM-Logical-Disk-Expansion)
+[[PUBLIC] VM Logical Disk Expansion Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VM-Logical-Disk-Expansion-Guide)
 
 [[PUBLIC] GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Git-Basics)
 
-[[PUBLIC] VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
+[[PUBLIC] VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-vCenter-&-ESXi-Patching-Guide)
 
 [[PUBLIC] Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Ansible-Getting-Started-Guide)
 
-[[PUBLIC] VMConsole Connection Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
+[[PUBLIC] VMConsole Access and Use Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VMconsole-Access-and-Use-Guide)
 
 </details>
 
