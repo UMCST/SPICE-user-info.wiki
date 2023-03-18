@@ -20,9 +20,15 @@
 
 <details><summary>Knowledge Base</summary>
 
+[[PUBLIC] TMUX Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Tmux-Guide)
+
+[[PUBLIC] Supermicro IPMI Management Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Supermicro-IPMI-Management-Guide)
+
+[[PUBLIC] Reverse Web Proxy Management](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Reverse-Web-Proxy-Management)
+
 [[PUBLIC] VM Logical Disk Expansion Guide](https://github.com/UMCST/SPICE-user-info/wiki/VM-Logical-Disk-Expansion)
 
-[[PUBLIC] GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-Git-Basics)
+[[PUBLIC] GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Git-Basics)
 
 [[PUBLIC] VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
 
@@ -61,7 +67,7 @@
 
 [[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
 
-[[PRIVATE] Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-Guacamole-Admin-Guide)
+[[PRIVATE] Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Guacamole-Admin-Guide)
 
 [[PRIVATE] PCP Instance Guidelines](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-PCP-instance-guidelines)
 
@@ -75,7 +81,7 @@
 
 <details><summary>Unsorted</summary>
 
-[[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-How-to-Create-a-SPICE-Wiki--Page)
+[[PRIVATE] How to Create a SPICE Wiki Page](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-How-to-Create-a-SPICE-Wiki--Page)
 
 [[PRIVATE] Contributor Onboarding Items](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Contributor-Onboarding-Items)
 
