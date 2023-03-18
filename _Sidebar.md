@@ -10,8 +10,6 @@
 
 ### SPICE User Resources
 
-[[PUBLIC] VMConsole Connection Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
-
 <details><summary>Setup</summary>
 
 [[PUBLIC] WireGuard Application Setup](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-WireGuard-Application-Setup)
@@ -29,6 +27,8 @@
 [[PUBLIC] VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-SPICE-vCenter-&-ESXi-Patching-Guide)
 
 [[PUBLIC] Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-Ansible-Getting-Started-Guide)
+
+[[PUBLIC] VMConsole Connection Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPUBLIC%5D-VMConsole-Access-and-Use-Guide)
 
 </details>
 
