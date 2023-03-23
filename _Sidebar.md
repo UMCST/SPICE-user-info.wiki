@@ -20,7 +20,7 @@
 
 <details><summary>Knowledge Base</summary>
 
-[[PUBLIC] Wazuh Elast Distributed Deployment Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Wazuh-Elastic-Distributed-Deployment-Guide)
+[[PUBLIC] Wazuh Elastic Distributed Deployment Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Wazuh-Elastic-Distributed-Deployment-Guide)
 
 [[PUBLIC] VMWare Tools Deployment Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VMware-Tools-Deployment-Guide)
 
