@@ -60,7 +60,7 @@
 
 [[PRIVATE] Bi-Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Bi-Weekly-Patching-Guide)
 
-[[PRIVATE] On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-SPICE-On-Campus-Patching-Guide)
+[[PRIVATE] On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-On-Campus-Patching-Guide)
 
 </details>
 
