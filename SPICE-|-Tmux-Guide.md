@@ -4,4 +4,25 @@ Tmux is a terminal multiplexer; it allows you to create several "pseudo terminal
 Tmux also decouples your programs from the main terminal, protecting them from accidental disconnecting. You can detach tmux from the current terminal, and all your programs will continue to run safely in the background. Later, you can reattach tmux to the same or a different terminal. 
 
 # How do you use it?
-To start 
+Tmux uses many keyboard shortcuts that are triggered by pressing the "prefix" combination which by default is **Ctrl+B**. Going forward `$` represents a normal command while `:` represents inside a tmux session using the prefix combination followed by the `:` and the rest of the command. 
+## Sessions
+To start a new session
+
+`$ tmux` which is short for `$ tmux new-session` or `:new`
+
+To start a new session with a name
+
+`tmux new -s <name of session>` or `:new -s <name of session>`
+
+Kill/Delete session with name
+
+`$ tmux kill-ses -t <name of session>` which is short for `tmux kill-session -t <name of session>`
+
+Kill/Delete all sessions but the current
+
+`$ tmux kill-ses -a`
+
+Kill/Delete sessions but <name of session>
+
+`$ tmux kill-ses -a -t <name of session>`
+
