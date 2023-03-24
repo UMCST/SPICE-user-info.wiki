@@ -65,3 +65,43 @@ Move to next session
 `Ctrl` + `b` then `)`
 
 ## Panes 
+Toggle last active pane
+
+`Ctrl` + `b` then `;`
+
+Split pane with horizontal layout
+
+`Ctrl` + `b` then `%`
+
+Split pane with vertical layout
+
+`Ctrl` + `b` then `"`
+
+Close current pane
+
+`Ctrl` + `b` then `x`
+
+Toggle synchronize-panes (send command to all panes)
+
+`:setw synchronize-panes` 
+
+Switch to pane to the direction
+
+`Ctrl` + `b` then `<up arrow>`
+
+`Ctrl` + `b` then `<down arrow>`
+
+`Ctrl` + `b` then `<left arrow>`
+
+`Ctrl` + `b` then `<right arrow>`
+
+Move the current pane left
+
+`Ctrl` + `b` then `{`
+
+Move the current pane right
+
+`Ctrl` + `b` then `}`
+
+## For More Info
+https://tmuxcheatsheet.com
