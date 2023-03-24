@@ -12,11 +12,11 @@ To start a new session
 
 To start a new session with a name
 
-`tmux new -s <name of session>` or `:new -s <name of session>`
+`$ tmux new -s <name of session>` or `:new -s <name of session>`
 
 Kill/Delete session with name
 
-`$ tmux kill-ses -t <name of session>` which is short for `tmux kill-session -t <name of session>`
+`$ tmux kill-ses -t <name of session>` which is short for `$ tmux kill-session -t <name of session>`
 
 Kill/Delete all sessions but the current
 
@@ -26,3 +26,42 @@ Kill/Delete sessions but <name of session>
 
 `$ tmux kill-ses -a -t <name of session>`
 
+Rename Session
+
+`Ctrl` + `b` then `$`
+
+Detach from session
+
+`Ctrl` + `b` then `d`
+
+Detach others from the session
+
+`:attach -d`
+
+Show all sessions
+
+`$ tmux ls` or `tmux list-sessions`
+
+`Ctrl` + `b` then `s`
+
+Attach to last session
+
+`$ tmux a` or `$ tmux attach-session`
+
+Attach to session with <name of session>
+
+`$ tmux a -t <name of session>` or `$ tmux attach-session -t <name of session>`
+
+Session and Window Preiew
+
+`Ctrl` + `b` then `w`
+
+Move to previous session
+
+`Ctrl` + `b` then `(`
+
+Move to next session
+
+`Ctrl` + `b` then `)`
+
+## Panes 
