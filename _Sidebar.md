@@ -14,9 +14,9 @@
 
 [[PUBLIC] PCP Public Cloud Platform](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-PCP-Public-Cloud-Platform)
 
-[[Public] DCP Data Center Platform](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-DCP-Data-Center-Platform)
+[[PUBLIC] DCP Data Center Platform](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-DCP-Data-Center-Platform)
 
-[[Public] MAP Mobile Access Platform](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-MAP-Mobile-Access-Platform)
+[[PUBLIC] MAP Mobile Access Platform](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-MAP-Mobile-Access-Platform)
 
 </details>
 
