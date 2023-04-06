@@ -79,7 +79,7 @@
 
 [[PRIVATE] Admin VPN Profile Setup](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Admin-VPN-Profile-Setup)
 
-[[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/%5BPRIVATE%5D-Public-Cloud-Platform-Access-Guide)
+[[PRIVATE] Public Cloud Platform Admin Access Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Public-Cloud-Platform-Access-Guide)
 
 [[PRIVATE] Guacamole Admin Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Guacamole-Admin-Guide)
 
