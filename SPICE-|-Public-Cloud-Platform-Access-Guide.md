@@ -13,3 +13,12 @@ General Guidelines:
    - ACG Wazuh Manager (wz-manager0.epcp.spicelab.org)
 - Through Juniper or Garlic
    - Terraform2 (terraform2.epcp.spicelab.org)
+
+When it comes to accessing to accessing the Azure web-console. The steps to do so follow:
+1. Head over to [azure.microsoft.com](https://azure.microsoft.com/en-us/)
+2. Sign In with the button found in the top right of the landing page with your University of Maine credentials
+3. Once logged in, select your profile in the top right of the screen and press the "Switch Directory" option
+4. You should see both "University of Maine System" and "UM-CSEC" under the All Directories section.
+5. Select the "Switch" button alongside the "UM-CSEC" entry
+6. You should now find yourself in the new directory
+   - To verify this, mouse back over to the "Switch Directory" button under your profile, you should now see that UM-CSEC is your current directory.
