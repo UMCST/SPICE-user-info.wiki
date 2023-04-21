@@ -20,7 +20,7 @@ Begin with a **main.yml** file. This is the entry point to the playbook. The **m
 4. `roles:` Use a YAML list to list out the roles to be run on the aforementioned hosts. Separately, if roles are not being used, use `tasks:` to start listing out the tasks to be run.
 
 ## Common tasks
-- `shell:` or `command:` — used to execute a remote command on the host. Capture the command’s output using the register directive, detailed below. Use command: for simple, single commands and use shell: to use features like piping or redirection. Before using these modules, see if there are other modules Ansible provides to accomplish your specific task.
+- `shell:` or `command:` — used to execute a remote command on the host. Capture the command’s output using the register directive, detailed below. Use `command:` for simple, single commands and use `shell:` to use features like piping or redirection. Before using these modules, see if there are other modules Ansible provides to accomplish your specific task.
 - `debug:` — used to print debug info or otherwise information the user should see to Ansible’s output. Supply `var:` to print the contents of a variable, and supply `msg:` and a string to print a message.
    - To include a variable in a string, surround the name of the variable with two curly brackets in the middle of the string.
    - Ex. `“Value of the variable: {{ test_variable }}”`
