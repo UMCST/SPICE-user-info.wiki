@@ -1,0 +1,1 @@
+This guide will outline the basic requirements of any virtual machine host spun up for lab or practice infrastructure.
