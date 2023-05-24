@@ -1,5 +1,8 @@
 ![PCPVisual](https://github.com/UMCST/SPICE-user-info/assets/105980221/9296f2e2-f492-4f92-9320-0d86a43430f0)
-\* Visual representation of the layout of the Public Cloud Platform (PCP) -> [Link to Full Resolution Image](https://user-images.githubusercontent.com/105980221/240686370-9296f2e2-f492-4f92-9320-0d86a43430f0.png)
+\* Visual representation of the layout of the Public Cloud Platform (PCP) 
+
+
+<a href="https://user-images.githubusercontent.com/105980221/240686370-9296f2e2-f492-4f92-9320-0d86a43430f0.png" target="_blank">Link to Full Resolution Image</a>
 
 # What is the purpose of the PCP
 As it's name suggest, the PCP is comprised of the cloud-based infrastructure currently employed by the SPICE project. 
