@@ -3,7 +3,12 @@ This guide will outline the basic requirements of any virtual machine host spun 
 ## Linux
 Though there are numerous distros to choose from that we utilize for various contexts, any distros running on Redhat, Debian, BSD, etc. have pretty similar hardware requirements, though these vary based on configuration.
 
-Non-headless (VDIs)
+| Service | Assumed OS |  Processor Count | Processor Core Count | Memory |  Hard Disk Size | 
+| --- | --- | --- | --- | --- | --- |
+| Linux Workstation (VDI) | Linux | 1 | 1 | 2 GB | 16 GB |
+| Windows Workstation | Windows (GUI) | 1 | 2 | 4 GB | 30 GB |
+| Gateway | Headless Linux | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
+| AD | Windows (GUI) | 
 
 Processor #: **1**
 
@@ -19,7 +24,7 @@ Processor #: **2**
 
 Core Count #: **2**
 
-Hard Disk: **16 GB** (Assuming either logging isn't being done or is being forwarded to a separate host)
+Hard Disk: **16 GB** 
 
 
 
