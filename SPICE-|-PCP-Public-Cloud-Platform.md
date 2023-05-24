@@ -1,6 +1,4 @@
-<p align="center">
-  <img width="1794" height="900" src="https://github.com/UMCST/SPICE-user-info/assets/105980221/5927cf49-20cb-4a75-807e-acde5182671f">
-</p
+![PCPVisual](https://github.com/UMCST/SPICE-user-info/assets/105980221/9296f2e2-f492-4f92-9320-0d86a43430f0)
 \* Visual representation of the layout of the Public Cloud Platform (PCP)
 
 # What is the purpose of the PCP
