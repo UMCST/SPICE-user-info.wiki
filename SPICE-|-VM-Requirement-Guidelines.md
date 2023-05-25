@@ -11,7 +11,7 @@ As this guide is bound to have errors and need to be added to as new services ar
 | Docker Manager | Linux | 2 | 1 | 4 GB | 30 GB |
 | Docker Worker | Linux | 1 | 1 | 2 GB | 30 GB |
 | Wazuh | Linux | 1 | 1 | 8 GB | 30 GB |
-| Jumpbox | Linux | 1 | 1 | 2 GB | 30 GB (REVISIT) |
+| Jumpbox | Linux | 1 | 1 | 2 GB | 16 GB |
 | CA | Windows | 1 | 2 | 6 GB | 50 GB |
 | Proxy (Teleport, HAProxy, etc.) | Linux | 2 | 1 | 4 GB | 20 GB (May require more if using specific logging tools like Teleport screen recordings)|
 | Jenkins | Linux | 2 | 1 | 4 GB | 30 GB |
