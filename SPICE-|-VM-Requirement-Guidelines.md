@@ -4,7 +4,7 @@ As this guide is bound to have errors and need to be added to as new services ar
 
 | Service/Primary Function | Assumed OS |  Processor Count | Processor Core Count | Memory |  Hard Disk Size | 
 | --- | --- | --- | --- | --- | --- |
-| Linux Workstation | Linux (With GUI) | 1 | 1 | 2 GB | 16 GB |
+| Linux Workstation (VDI) | Linux (With GUI) | 1 | 1 | 2 GB | 16 GB |
 | Windows Workstation | Windows (With GUI) | 1 | 2 | 4 GB | 30 GB |
 | Gateway | Linux | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
 | AD/DNS | Windows | 2 | 2 | 6 GB | 50 GB |
