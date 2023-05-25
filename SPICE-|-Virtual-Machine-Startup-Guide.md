@@ -8,4 +8,10 @@ This guide is also structured in such a way that assumes you've already gained a
 
 1. Navigate to the VM-Templates icon (second from the left) on the left side of the vSphere landing page as shown below:
 
-2. Using the tree dropdowns, navigate over to the proper directory where you want to keep your VM, create folders as necessary. 
+2. Using the tree, navigate over to the proper directory where you want to keep your VM, create directories as necessary.
+
+3. Select the directory in which you want your VM to reside, mouse over to the **ACTIONS** option to the right of the directory name in the middle of the screen.
+
+4. Select **New Virtual Machine...**
+
+5. Unless instructed otherwise, keep the default creation type, that being **
