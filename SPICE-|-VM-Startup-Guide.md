@@ -32,3 +32,6 @@ This guide is also structured in such a way that assumes you've already gained a
    - Farther down, ensure that under "New Network" you have the proper network selected, if you don't know which network to select, ask Ben.
    - Expand the "New CD/DVD Drive" option and switch the setting from "Client Device" to "Datastore ISO File"
       - Unless instructed otherwise, you'll most likely find the ISO for your 
+
+
+make datastore ambiguous
