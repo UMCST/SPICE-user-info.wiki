@@ -22,3 +22,4 @@ As this guide is bound to have errors and need to be added to as new services ar
 ADD NOTES FIELD
 Note on how gateway is represented as minimum requirement
 Baseline 1 processor, adjust core count
+Gateway depends on number of hosts that gateway is encapsulating
