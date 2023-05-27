@@ -18,3 +18,5 @@ As this guide is bound to have errors and need to be added to as new services ar
 | Jenkins | Linux | 2 | 1 | 4 GB | 30 GB |
 
 \* Sparing the **Linux Workstation**, **Windows Workstation** and **AD/DNS** boxes, all of the above are assumed to be headless.
+
+ADD NOTES FIELD
