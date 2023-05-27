@@ -20,3 +20,4 @@ As this guide is bound to have errors and need to be added to as new services ar
 \* Sparing the **Linux Workstation**, **Windows Workstation** and **AD/DNS** boxes, all of the above are assumed to be headless.
 
 ADD NOTES FIELD
+Note on how gateway is represented as minimum requirement
