@@ -24,7 +24,7 @@ If so, then you may **restart the wireguard interface** by running
 `sudo wg show` 
 This indicates the addition of the new peer was successful. Match the IP address to the peer using the spreadsheet.
 
-6. In order to share the configuration with an end-user, you should encrypt it before sending it off. **Generate a passphrase to encrypt the file** with the [Bitwarden Password Generator](https://bitwarden.com/password-generator/) , and store it securely on **BitWarden Send**, not forgetting to encrypt and upload the information (which should just be the passphrase).
+6. In order to share the configuration with an end-user, you should encrypt it before sending it off. **Generate a passphrase to encrypt the file** with the [Bitwarden Password Generator](https://bitwarden.com/password-generator/) , and store it securely on **BitWarden Send**
 
 7. **Encrypt the file in the GPG format** using the passphrase which was generated. A command which will perform this encryption is 
 `sudo gpg -c /etc/wireguard/clients/<InitName#>.conf`
