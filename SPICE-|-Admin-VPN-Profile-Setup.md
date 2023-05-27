@@ -32,7 +32,7 @@ which will output a file of the same name with ".gpg" appended to the filename.
 
 8. **Copy the encrypted configuration file** from /etc/wireguard/clients/<InitName#>.conf.gpg to /tmp. Feel free to use the following command: `sudo cp /etc/wireguard/clients/mapa-<InitName#>-wg0.conf.gpg /tmp`
 
-9. **SCP the encrypted configuration file** to jump.mapa.spicelab.org so that you or someone else can **retrieve the configuration.** The following command may work for you, running from the jumpbox: 
+9. **SCP the encrypted configuration file** to <an admin jump> so that you or someone else can **retrieve the configuration.** The following command may work for you, running from the jumpbox: 
 `scp <user>@<vpnhost>:/tmp/mapa-<InitName#>-wg0.conf.gpg /tmp/`
 (Don’t miss the period at the end.)
 
