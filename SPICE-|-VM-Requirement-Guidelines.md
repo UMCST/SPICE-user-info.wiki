@@ -6,7 +6,8 @@ As this guide is bound to have errors and need to be added to as new services ar
 | --- | --- | --- | --- | --- | --- |
 | Linux Workstation (VDI) | Linux (With GUI) | 1 | 1 | 2 GB | 16 GB |
 | Windows Workstation | Windows (With GUI) | 1 | 2 | 4 GB | 30 GB |
-| Gateway | Linux | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
+| VyOS Gateway | Linux | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
+| pfSense Gateway | FreeBSD | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
 | AD/DNS | Windows | 2 | 2 | 6 GB | 50 GB |
 | Docker Manager | Linux | 2 | 1 | 4 GB | 30 GB |
 | Docker Worker | Linux | 1 | 1 | 2 GB | 30 GB |
