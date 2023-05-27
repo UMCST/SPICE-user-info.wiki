@@ -22,7 +22,7 @@ This guide is also structured in such a way that assumes you've already gained a
 
 8. For a storage device, once again, unless instructed otherwise, select **sugar-ds0**.
 
-9. For the compatibility section, switch the option to be compatible with "ESXi 6.0 and later."
+9. For the compatibility section, switch the option to be compatible with "ESXi 6.0 and later." Potentially switch to 7.0 and later
 
 10. For selecting the guest OS, do this in accordance with what OS that you are planning to install, if there isn't an option for your exact OS, just go for the closest thing since this step isn't strictly crucial.
 
