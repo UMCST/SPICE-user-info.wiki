@@ -32,18 +32,10 @@ All credentials for SPICE hosts can be found in BitWarden.
 
    (b) Verify that all hosts in the inventory.ini file are available to be patched at this time 
 
-   (c) Run the autopatching prechecks playbook to verify the following:
-   - There are no active Admin VPN sessions
+   (c) Run the autopatching playbook
+   - Prechecks will run first for all hosts to be autopatched and other hosts to be manually patched. Pay attention to the output to review checks that are failed. Press Enter to acknowledge failed checks for manually patched hosts, and type `yes` or `no` for autopatched hosts that failed checks to either continue patching on the host or stop.
 
-   - There are no users logged in
-
-   - There are no active tmux sessions
-
-   - The system doesn't require a reboot
-
-     The playbook will present this information, if found, near the end of its execution.
-
-   (d) Run the autopatching playbook 
+   - The prechecks check each host to ensure there are no active admin VPN sessions, there are no users logged in, there are no active tmux sessions, and that the system doesn't require a reboot. If a reboot is required and patching is selected to continue, the host will reboot before patching.
 
    - If a host did not reboot, check to see if it has been rebooted in the last 30 days. If not, reboot the host. 
 5. Record the output in the patching form 
