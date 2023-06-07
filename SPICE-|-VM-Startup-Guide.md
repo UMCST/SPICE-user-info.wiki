@@ -1,6 +1,6 @@
 Following is the steps necessary to deploy a Virtual Machine with vSphere through the webportal residing on [vCenter](https://vcenter0.dcp.spicelab.org). While the methods employed in this guide are meant to reflect the process strictly for vSphere, the same process can be followed in vCenter, though the specific modifications in the setup of the VM, such as the drive provisioning method and template OS, have slightly different methods of selection. 
 
-This guide is also structured in such a way that assumes you've already gained access to the vSphere client, if this hasn't already been done, refer back to the [VMConsole Access Guide](). Once you have accessed the client, you can begin the following steps.
+This guide is also structured in such a way that assumes you've already gained access to the vSphere client, if this hasn't already been done, refer back to the [VMconsole Access and Use Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VMconsole-Access-and-Use-Guide). Once you have accessed the client, you can begin the following steps.
 
 ---
 
@@ -27,7 +27,7 @@ This guide is also structured in such a way that assumes you've already gained a
 10. For selecting the guest OS, do this in accordance with what OS that you are planning to install. If there isn't an option for your exact OS, just go for the closest thing since this step isn't strictly crucial.
 
 11. Now, on "Customize hardware" screen, this is where the most modification is going to be performed:
-   - When it comes to the CPU, Memory, and New Hard Disk capacities, refer to the [SPICE | VM Requirement Guidelines](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VM-Requirement-Guidelines).
+   - When it comes to the CPU, Memory, and New Hard Disk capacities, refer to the [VM Requirement Guidelines](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VM-Requirement-Guidelines).
    - Under "New Hard Disk" > "Disk Privisioning", change this setting from "Thick Provisioned Lazy Zeroed" to "Thin Provision".
    - Farther down, ensure that under "New Network" you have the proper network selected, if you don't know which network to select, ask Ben.
    - Expand the "New CD/DVD Drive" option and switch the setting from "Client Device" to "Datastore ISO File"
