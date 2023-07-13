@@ -19,6 +19,15 @@ These are a couple of lines to point out because, depending on your method of se
 
 While it pains me to say this, conf.d is the better choice in organizing configuration files in Nginx. As you may or may not know, historically, we would use the sites-available/sites-enabled structure (though only strictly for debian-based OS's) to dictate whether or not a site should be present depending on whether or not you have a sym-link present in sites-enabled to a config in sites-available. However, due to it's presence only on Debian and the admittedly more intuitive method of conf.d filestructure, I'll be moving forward with conf.d in this guide. I will, however, include a segment at the end of this guide on sites-available/sites-enabled since it's something that you'll very likely run into at some point or another (older infrastructure, etc.).
 
+Since we're going over the configuration setup later on, the only thing you really need to worry about is the naming scheme of files in conf.d. For every virtual host, whether its a url forwarder, a reverse web proxy, or actually pointing to a directory on the local machine, has the format of <subdomain name>.conf. So, if I own the domain **spicelab.org** and want to create a config for **wazuh.spicelab.org**, the name of my file in conf.d will be **wazuh.spicelab.org.conf**. And this is a strict requirement since Nginx does the virtual host lookup based on the filename.
+
+
+
+
+
+
+
+
 
 
 
