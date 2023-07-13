@@ -21,8 +21,25 @@ While it pains me to say this, conf.d is the better choice in organizing configu
 
 Since we're going over the configuration setup later on, the only thing you really need to worry about is the naming scheme of files in conf.d. For every virtual host, whether its a url forwarder, a reverse web proxy, or actually pointing to a directory on the local machine, has the format of <subdomain name>.conf. So, if I own the domain **spicelab.org** and want to create a config for **wazuh.spicelab.org**, the name of my file in conf.d will be **wazuh.spicelab.org.conf**. And this is a strict requirement since Nginx does the virtual host lookup based on the filename.
 
+## Sample Configs
 
+### Reverse Web Proxy
 
+If you didn't already know, a reverse web proxy allows you to forward user and web browser requests to web servers on a network, all while protecting the identity of the web server actually operating on these requests. This has multiple applications. From an administrative and cybsersecurity standpoint, it makes your network that much more secure since, if you configure your firewalls correctly, you only really need to worry about locking down access to one publicly accessible host as opposed to all of them since all of the traffic to the hidden hosts are only allowed from your own proxy server and nothing else. You can learn more [here](https://google.com). A reverse web proxy also has basically a million other benefits and capabilities further than this, but for this guide, we're just going to focus on the config itself.
+
+#### Sample Config
+
+server {
+    listen 80;
+    server_name rocketchat.ad.sweetcentral.org;
+
+    location / {
+            proxy_set_header X-Real-IP $remote_addr;
+            proxy_set_header Host $host;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_pass https://sourpatch.sweetcentral.org;
+    }
+}
 
 
 
