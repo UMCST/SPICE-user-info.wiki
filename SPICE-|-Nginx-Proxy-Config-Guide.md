@@ -49,11 +49,36 @@ Now you can really just copy paste this config for the most part and you'd only 
 
 **proxy_pass** - Now this is the subdomain name of your host you want the proxy host to point to. In terms of https vs. http and such, the same rules apply to this as everything else (handle 80 -> 443 redirects internally, etc.)
 
+### HTTPS Redirects
+
+Https redirects are another great thing to implement in your virtual host setup in Nginx. If you weren't already aware, when you search **google.com** in a browser, for example, you're doing so over port 80. But you may notice that when you actually press enter, you see that "https://" automatically pops up in the search bar even though you didn't specify to use Https. Google is using what's called an https redirect where the traffic coming in over port 80 is redirected to port 443 that was the more secure https protocol can be used. Below I've included two sample configs, one that does a global https redirect on your machine as well as one that does it for a specific site, both of these having their own advantages.
+
+#### Sample Config
+```
+server {
+    listen 80 default_server;
+
+    server_name _;
+
+    return 301 https://$host$request_uri;
+}
+```
+As you can see, https redirects are exceedingly simple to put together, but they're also really easy to understand!. In this situation, if you're doing a global redirect, you're going to want to put this in your "default.conf" file since you can see I'm using the "default_server" directive in the listening port line. Then, since I have "server_name _;", that indicates that this applies to all subdomains that are hitting the server, regardless of name. Then, we use a 301 redirect (moved permanently), to re-route the user's request to it's https equivalent.
+
+#### Sample Config
+```
+server {
+    listen 80;
+
+    server_name foo.com;
+    return 301 https://foo.com$request_uri
+}
+```
+
+More often than not, however, you'll likely be using site-specific re-routes since while a little less clean than a global redirect, it's far more modular and will cause you less problems when scaling your infrastructure in the future. Ultimately, a global redirect is fine on a production webserver and may even be encouraged since it leaves no chance of accidentally leaving a server on http, but for any kind of development environment, it's just really annoying and time-consuming to be constantly generating ssl certs for test servers. In terms of the differences in this config that I just provided, you can see that I'm no longer using the "default server" directive since, in this situation, this server block would be included in the **foo.com.conf** file instead of the **default.conf** file. Additionally, you can see that the "server_name" and 301 redirect are adjusted accordingly to accommodate for this singular site.
 
 
-
-
-
+I would also go over configuring SSL for servers, but with the sheer amount of variation in automatic and manual implementation of it, I'm going to leave it be for now, though I'll probably make a guide for using Certbot with Nginx for configuring SSL through the command line. Once that is created, it will be linked [here](https://google.com) if you want to learn some more about that. Additionally, since in the case of Certbot, and potentially other tools, the ssl config is automatically applied to the site config, you don't necessarily need to know much about what's going on under the hood.
 
 
 
