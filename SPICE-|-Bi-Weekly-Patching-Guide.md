@@ -52,3 +52,5 @@ All credentials for SPICE hosts can be found in BitWarden.
    - Under “TASK: linux reboot if needed” , if any have not “skipped” , then they were rebooted, and need the airtable record updated for that 
 
 9. Make sure any essential services, Wireguard, Wazuh, etc. are working properly via their user interface
+----
+![Patching Diagram](https://github.com/UMCST/SPICE-user-info/assets/103666956/1a21ba01-fc03-4ea1-8acb-be19a7dc5ee4)
