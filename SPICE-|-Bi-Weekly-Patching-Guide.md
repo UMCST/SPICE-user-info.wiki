@@ -33,9 +33,10 @@ All credentials for SPICE hosts can be found in BitWarden.
    (b) Verify that all hosts in the inventory.ini file are available to be patched at this time 
 
    (c) Run the autopatching playbook
-   - Prechecks will run first for all hosts to be autopatched and other hosts to be manually patched. Pay attention to the output to review checks that are failed. Press Enter to acknowledge failed checks for manually patched hosts, and type `yes` or `no` for autopatched hosts that failed checks to either continue patching on the host or stop.
 
-   - The prechecks check each host to ensure there are no active admin VPN sessions, there are no users logged in, there are no active tmux sessions, and that the system doesn't require a reboot. If a reboot is required and patching is selected to continue, the host will reboot before patching.
+   - The prechecks check each host to ensure there are no active admin VPN sessions, there are no users logged in, there are no active tmux sessions, and that the system doesn't require a reboot. If a reboot is required and patching is selected to continue, the host will reboot before patching. (If there is a recent connection to the Admin VPN, you can confirm with the user that it is okay to patch, by checking the allowed ips section on the error and cross referencing it with the admin VPN tab IPs)
+
+   - Prechecks will run first for all hosts to be autopatched and other hosts to be manually patched. Pay attention to the output to review checks that are failed. Press Enter to acknowledge failed checks for manually patched hosts, and type `yes` or `no` for autopatched hosts that failed checks to either continue patching on the host or stop.
 
    - If a host did not reboot, check to see if it has been rebooted in the last 30 days. If not, reboot the host. 
 5. Record the output in the patching form 
@@ -43,9 +44,9 @@ All credentials for SPICE hosts can be found in BitWarden.
 6. Manually patch the remaining hosts 
    - Patch the jumpbox last 
 
-   - Patch PCP hosts via terraform2 host
+   - In order to reach terraform2 you must be on Juniper which has the ssh key
 
-      - In order to reach terraform2 you must be on Juniper which has the ssh key
+   - Patch PCP hosts
 
    - Manually patch any hosts that failed autopatching 
 
