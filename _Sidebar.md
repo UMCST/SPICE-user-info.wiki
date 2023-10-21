@@ -66,13 +66,13 @@
 
 ### SPICE Admin Resources
 
-<details><summary>Patching & Maintence</summary>
+<details><summary>Patching & Maintenance</summary>
 
 [[PRIVATE] Bi-Weekly Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Bi-Weekly-Patching-Guide)
 
 [[PRIVATE] On Campus Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-On-Campus-Patching-Guide)
 
-[[PRIVATE] MAPA Shutdown Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-MAPA-Maintenence-Procedure)
+[[PRIVATE] MAPA Maintenance Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-MAPA-Maintenence-Procedure)
 
 </details>
 
