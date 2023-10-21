@@ -20,6 +20,7 @@ To begin work on anything physical on MAPA, for example changing out the power s
 17. Power DNS0 and verify that it works by re-connecting to vSphere using its host name, this might take some time give it 5 or so minutes
 18. Power on MAPA-VPN0 and verify the admin vpn works by reconnecting to the admin vpn, logging into wasabi and running the (sudo wg show) command
 19. Send out an announcement that you have completed your work on MAPA!
-20. Congrats!!!
+20. ????
+21. Profit
 
 The most important services running on MAPA are the admin VPN aswell as the DNS server for MAPA
