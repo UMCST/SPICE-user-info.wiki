@@ -47,7 +47,7 @@ All credentials for SPICE hosts can be found in BitWarden.
 
    - Manually patch any hosts that failed autopatching 
 
-   - Perform a choco update and pause updates for a month
+   - On the Windows hosts perform a choco updgrade and pause updates for a month
 7. Record the output in the patching form 
 
 8. Before sending off the form, update the airtable records for each host 
