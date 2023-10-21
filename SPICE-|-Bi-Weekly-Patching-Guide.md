@@ -45,6 +45,8 @@ All credentials for SPICE hosts can be found in BitWarden.
 
    - Patch PCP hosts via terraform2 host
 
+      - In order to reach terraform2 you must be on Juniper which has the ssh key
+
    - Manually patch any hosts that failed autopatching 
 
    - On the Windows hosts perform a choco updgrade and pause updates for a month
