@@ -6,8 +6,8 @@ As this guide is bound to have errors and need to be added to as new services ar
 | --- | --- | --- | --- | --- | --- |
 | Linux Workstation (VDI) | Linux (With GUI) | 1 | 1 | 2 GB | 16 GB |
 | Windows Workstation | Windows (With GUI) | 1 | 2 | 4 GB | 30 GB |
-| VyOS Gateway | Linux | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
-| pfSense Gateway | FreeBSD | 2 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) |
+| VyOS Gateway | Linux | 1 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) Refer to note below |
+| pfSense Gateway | FreeBSD | 1 | 1 | 2 GB | 16 GB (Assuming either logging isn't being done or is being forwarded to a separate host) Refer to note below |
 | AD/DNS | Windows | 2 | 2 | 6 GB | 50 GB |
 | Docker Manager | Linux | 2 | 1 | 4 GB | 30 GB |
 | Docker Worker | Linux | 1 | 1 | 2 GB | 30 GB |
@@ -17,8 +17,9 @@ As this guide is bound to have errors and need to be added to as new services ar
 | Proxy (Teleport, HAProxy, etc.) | Linux | 2 | 1 | 4 GB | 20 GB (50 GB to be safe if logs are going to be stored locally)|
 | Jenkins | Linux | 2 | 1 | 4 GB | 30 GB |
 
+## Notes
+\* Gateway specs are the minimum possible requirement and need scaling in accordance with size of 
 \* Sparing the **Linux Workstation**, **Windows Workstation** and **AD/DNS** boxes, all of the above are assumed to be headless.
-
 ADD NOTES FIELD
 Note on how gateway is represented as minimum requirement
 Baseline 1 processor, adjust core count
