@@ -18,9 +18,6 @@ As this guide is bound to have errors and need to be added to as new services ar
 | Jenkins | Linux | 2 | 1 | 4 GB | 30 GB |
 
 ## Notes
-\* Gateway specs are the minimum possible requirement and need scaling in accordance with size of 
+\* Gateway specs are the minimum possible requirement and need scaling in accordance with size of network (number of hosts it is encapsulating)
+
 \* Sparing the **Linux Workstation**, **Windows Workstation** and **AD/DNS** boxes, all of the above are assumed to be headless.
-ADD NOTES FIELD
-Note on how gateway is represented as minimum requirement
-Baseline 1 processor, adjust core count
-Gateway depends on number of hosts that gateway is encapsulating, scale as needed.
