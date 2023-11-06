@@ -1,4 +1,4 @@
-This guide will outline the basic requirements of any virtual machine host spun up for lab or practice infrastructure based on both the operating system as well as the services running on the host. When setting up hosts, make sure that you are referring back to the [OS Spin-Up Guide]() to make sure that you are setting everything up with the proper settings.
+This guide will outline the basic requirements of any virtual machine host spun up for lab or practice infrastructure based on both the operating system as well as the services running on the host. When setting up hosts, make sure that you are referring back to the [OS Spin-Up Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-VM-Startup-Guide) to make sure that you are setting everything up with the proper settings.
 
 As this guide is bound to have errors and need to be added to as new services are used, after making sure that your edits are correct, feel free to update this page.
 
