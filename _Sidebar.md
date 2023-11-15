@@ -46,6 +46,8 @@
 
 [[PUBLIC] GIT Basics](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Git-Basics)
 
+[[PUBLIC] Github Deploy Key Setup Guide](https://github.com/UMCST/SPICE-user-info/wiki/Github-Deploy-Key-Setup-Guide)
+
 [[PUBLIC] VMware vCenter & ESXi Patching Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-vCenter-&-ESXi-Patching-Guide)
 
 [[PUBLIC] Ansible Getting Started Guide](https://github.com/UMCST/SPICE-user-info/wiki/SPICE-%7C-Ansible-Getting-Started-Guide)
