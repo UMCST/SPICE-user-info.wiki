@@ -35,8 +35,8 @@
       5. quit
 2. `sudo pvresize /dev/\<name of partition\>` (probably sda3)
 3. Extend LVM (Command may differ if LVM configuration is not installer default which is unlikely)
-   * Ubuntu: `sudo lvextend -l +100%FREE “/dev/ubuntu-vg/ubuntu-lv”`
-   * Oracle Linux: `sudo lvextend -l +100%FREE “/dev/ol/root”`
+   * Ubuntu: `sudo lvextend -l +100%FREE /dev/ubuntu-vg/ubuntu-lv`
+   * Oracle Linux: `sudo lvextend -l +100%FREE /dev/ol/root`
 4. Resize FS
    * Ubuntu: `sudo resize2fs /dev/mapper/ubuntu--vg-ubuntu--lv`
    * Oracle Linux: `sudo xfs_growfs /`
