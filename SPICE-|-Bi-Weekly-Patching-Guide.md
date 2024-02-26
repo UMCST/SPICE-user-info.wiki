@@ -20,7 +20,7 @@ All credentials for SPICE hosts can be found in BitWarden.
    
    Connection example: `ssh spiceadmin@<garlic/juniper>.e<dcp/mapa>.spicelab.org -p <2222>` 
 
-   **NOTE:** Connections to emapa and edcp addresses are only allowed on campus, or off campus via the UMS Remote Access VPN(Viscosity client on macOS/Windows)
+   **NOTE:** Connections to emapa and edcp FQDNs are only accepted on University networks(wired, Eduroam), or off campus via the UMS Remote Access VPN(Viscosity client on macOS/Windows, alt config OpenVPN for Linux)
 
 3. ssh into tarragon from the admin jumpbox 
 
@@ -42,20 +42,19 @@ All credentials for SPICE hosts can be found in BitWarden.
 5. Record the output in the patching form 
 
 6. Manually patch the remaining hosts 
-   - Patch the jumpbox last 
+   - Patch the jump box being used for bi-weekly patching process last 
 
-   - In order to reach terraform2 you must be on Juniper which has the ssh key
-
-   - Patch PCP hosts
+   - For PCP patching, terraform2 is only accessible via specific addresses, including University networks where the DCP and MAP jump boxes sit
 
    - Manually patch any hosts that failed autopatching 
 
-   - On the Windows hosts perform a choco upgrade and pause updates for a month
+   - On the Windows hosts perform a choco upgrade and pause Windows updates for the longest extent possible
+
 7. Record the output in the patching form 
 
-8. Before sending off the form, update the airtable records for each host 
+8. BEFORE submitting the form, update the airtable records for each host 
    - Under “TASK: linux reboot if needed” , if any have not “skipped” , then they were rebooted, and need the airtable record updated for that 
 
-9. Make sure any essential services, Wireguard, Wazuh, etc. are working properly via their user interface
+9. Make sure any essential services, SPICE Admin VPN(WireGuard), Wazuh, etc. are working properly via their user interface
 ----
 ![Patching Diagram](https://github.com/UMCST/SPICE-user-info/assets/103666956/1a21ba01-fc03-4ea1-8acb-be19a7dc5ee4)
