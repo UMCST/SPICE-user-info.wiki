@@ -4,9 +4,9 @@
 
 ***
 
-## Part A : Setting up Account
+## Part A : Setting up an account
 
-1. Once invited, you should get a similar email
+1. Once invited, you should recieve a similar email
 <div align="center">
   <center>
     <img src="https://user-images.githubusercontent.com/79597328/208985165-67a88936-da2d-4d95-8729-b770044b966b.png" width="512" height="219">
@@ -20,6 +20,7 @@
   </center>
 </div>
 3. You will need to register a new account on the right side
+Use your @maine.edu account to register.
 
 <div align="center">
   <center>
@@ -46,7 +47,7 @@
     <img src="https://user-images.githubusercontent.com/79597328/208986429-d5750ff8-0c7d-44f9-b380-3c1aa9b6218e.png" width="512" height="177">
   </center>
 </div>
-6. Once enrollment is complete, you may get a confirmation message. Proceeding should log you in:
+6. Once enrollment is complete, you should receive a confirmation message. Proceeding should log you in:
 
 <div align="center">
   <center>
@@ -70,7 +71,7 @@ Here is the Link : [License Request](https://itacademy.vmware.com/catalog?pagena
 
 3. Also, you will need to download the software from VMware’s website
 
-    1. Download VMware Workstation Pro for Windows or Linux
+    b: Download VMware Workstation Pro for Windows or Linux
 
 Here is the Workstation Pro Link : [Workstation Pro for Windows or Linux](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
 <div align="center">
@@ -79,7 +80,7 @@ Here is the Workstation Pro Link : [Workstation Pro for Windows or Linux](https:
   </center>
 </div>
 
-  2. If you have macOS, download VMware Fusion Pro
+  b: If you have macOS, download VMware Fusion Pro
 
 Here is the Fusion Pro : [Fusion Pro for MacOS](https://www.vmware.com/products/fusion/fusion-evaluation.html)
 <div align="center">
