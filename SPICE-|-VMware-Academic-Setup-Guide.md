@@ -69,22 +69,22 @@ Use your @maine.edu account to register.
 
 2. As the course welcome page suggests, you will first need to submit license requests
 
-Here is the Link : [License Request](https://itacademy.vmware.com/catalog?pagename=Software-Licenses-Repository)
+ [License Request](https://itacademy.vmware.com/catalog?pagename=Software-Licenses-Repository)
 
 3. Also, you will need to download the software from VMware’s website
 
-    b: Download VMware Workstation Pro for Windows or Linux
+    A: Download VMware Workstation Pro for Windows or Linux
 
-Here is the Workstation Pro Link : [Workstation Pro for Windows or Linux](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
+ [Workstation Pro for Windows or Linux](https://www.vmware.com/products/workstation-pro/workstation-pro-evaluation.html)
 <div align="center">
   <center>
     <img src="https://user-images.githubusercontent.com/79597328/208986972-aa4fa7d1-7a8d-4137-8b65-30f6dfe6d4de.png" width="512" height="89">
   </center>
 </div>
 
-  b: If you have macOS, download VMware Fusion Pro
+  B: If you have macOS, download VMware Fusion Pro
 
-Here is the Fusion Pro : [Fusion Pro for MacOS](https://www.vmware.com/products/fusion/fusion-evaluation.html)
+[Fusion Pro for MacOS](https://www.vmware.com/products/fusion/fusion-evaluation.html)
 <div align="center">
   <center>
     <img src="https://user-images.githubusercontent.com/79597328/208987011-a1a0d2de-3ff1-46ed-95bd-5aee560242de.png" width="512" height="171">
