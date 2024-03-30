@@ -20,12 +20,14 @@
   </center>
 </div>
 3. You will need to register a new account on the right side
-Use your @maine.edu account to register.
+
 
 <div align="center">
   <center>
     <img src="https://user-images.githubusercontent.com/79597328/208986184-cff2c871-017e-41a0-b090-b8cdf9423b65.png" width="512" height="143">
   </center>
+
+Use your @maine.edu account to register.
 
 </div>
 <div align="center">
