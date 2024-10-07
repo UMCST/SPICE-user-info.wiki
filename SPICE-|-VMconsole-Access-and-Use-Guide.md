@@ -2,6 +2,7 @@
 In order to access the SPICE VMconsole, VMware Workstation Pro or VMware Fusion Pro are required(NOTE: "player" versions will not allow connection to vmconsole). 
 
 This software is available at no cost for personal and educational use. There are two methods to acquire the software:
+
 a) Use the publicly available process to download VMware software via a Broadcom Support Account you will need to create
 https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion
 
