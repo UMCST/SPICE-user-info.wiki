@@ -8,8 +8,6 @@ https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion
 b) Download the applicable installer for your operating system from the SPICE software repository:
 https://drive.google.com/drive/folders/1-ReNjV5RMp7irRjJJ_T8_ulpjm2Ryn59?usp=drive_link
 
-Software can be downloaded at [vmware.com](https://www.vmware.com/), and academic-use licensing can be acquired at no cost for students and staff of UMaine via UM-ACSEC's VMware Academic Program(VMAP) Subscription. Access to UM-ACSEC's VMAP may be requested via um.spicelab@maine.edu
-
 # Access:
 Note: In order to connect to the SPICE VMconsole, your network connection must meet one of the following conditions.
 1. If on-campus you must meet one of the following conditions:
