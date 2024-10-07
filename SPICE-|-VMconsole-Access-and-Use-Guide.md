@@ -1,6 +1,13 @@
 # VMware software:
 In order to access the SPICE VMconsole, VMware Workstation Pro or VMware Fusion Pro are required(NOTE: "player" versions will not allow connection to vmconsole). 
 
+This software is available at no cost for personal and educational use. There are two methods to acquire the software:
+a) Use the publicly available process to download VMware software via a Broadcom Support Account you will need to create
+https://www.vmware.com/products/desktop-hypervisor/workstation-and-fusion
+
+b) Download the applicable installer for your operating system from the SPICE software repository:
+https://drive.google.com/drive/folders/1-ReNjV5RMp7irRjJJ_T8_ulpjm2Ryn59?usp=drive_link
+
 Software can be downloaded at [vmware.com](https://www.vmware.com/), and academic-use licensing can be acquired at no cost for students and staff of UMaine via UM-ACSEC's VMware Academic Program(VMAP) Subscription. Access to UM-ACSEC's VMAP may be requested via um.spicelab@maine.edu
 
 # Access:
