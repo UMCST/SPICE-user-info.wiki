@@ -26,7 +26,7 @@ VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the fo
     <img src="https://user-images.githubusercontent.com/105980221/193833285-e0e040cc-9361-46c2-b375-a213b2ffb355.png" width="300" height="175">
 </div>
 
-2: Enter the server name: **vmconsole.edcp.spicelab.org** followed by your AD username and password in their respective fields
+2: Enter the server name: **vmconsole.spicelab.org** followed by your AD username and password in their respective fields
 
 <div>
     <img src="https://user-images.githubusercontent.com/105980221/193833283-5310e2e8-aa45-46e1-ae9f-7ee30e62a139.png" width="300" height="150">
