@@ -28,7 +28,7 @@ VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the fo
 
 2: Enter the server name: **vmconsole.spicelab.org** followed by your AD username and password in their respective fields
 
-![spicelogin](https://github.com/user-attachments/assets/9668a081-41c5-44ab-aad2-4cd6ea7b2a97)
+![spicelogin](https://github.com/user-attachments/assets/48100163-13b2-4afc-9060-c7e9b14c1cd5)
 
 
    - If met with a certificate warning, select "don't show", and then "continue"
