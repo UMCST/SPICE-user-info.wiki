@@ -28,16 +28,16 @@ VMware Workstation Pro (Windows, Linux) or VMware Fusion Pro (Apple) with the fo
 
 2: Enter the server name: **vmconsole.spicelab.org** followed by your AD username and password in their respective fields
 
-<div>
-    <img src="https://user-images.githubusercontent.com/105980221/193833283-5310e2e8-aa45-46e1-ae9f-7ee30e62a139.png" width="300" height="150">
-</div>
+![spicelogin](https://github.com/user-attachments/assets/9668a081-41c5-44ab-aad2-4cd6ea7b2a97)
+
+
    - If met with a certificate warning, select "don't show", and then "continue"
 
-   - A successful connection should look like this:
-<div>
-    <img src="https://user-images.githubusercontent.com/105980221/197819196-04039e81-865e-40d4-a385-60f5167c9aa9.png" width="500" height="300">
-</div>
+![spice_cert_warning](https://github.com/user-attachments/assets/dcb7fc52-7640-455e-bfa2-705ec5e098c5)
 
+
+   - A successful connection should look like this:
+![spice_login_example](https://github.com/user-attachments/assets/669991fe-2285-4c5d-8ff5-6d79ef2d2513)
 
 # Tips:
 - To copy text into a virtual machine, select the field you want to enter text into on the VM, then use Edit > Paste 
